@@ -1,0 +1,59 @@
+/* Réinitialisation basique pour éviter les marges par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corps de la page : hauteur pleine écran, police simple */
+body {
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Conteneur principal : utilise Grid pour diviser la page en lignes */
+.container {
+    height: 100%;
+    display: grid;
+    gap: 10px;  /* Espace entre les blocs */
+    padding: 10px;
+    grid-template-rows: auto 60px 1fr 60px;  /* Hauteurs des lignes : logo/pub, nav, contenu, footer */
+}
+
+/* Ligne du haut : logo et pub côte à côte */
+.top {
+    display: grid;
+    grid-template-columns: 300px 1fr;  /* Logo fixe à 300px, pub prend le reste */
+    gap: 10px;
+    height: 80px;
+}
+
+/* Blocs principaux : couleur de fond grise, centrage du texte */
+.logo,
+.pub,
+.navigation,
+.edito,
+.actualites,
+.produits,
+.telechargement,
+.footer {
+    background: #9a9a9a;  /* Gris clair */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+/* Navigation et footer : gris plus foncé */
+.navigation,
+.footer {
+    background: #7a7a7a;  /* Gris foncé */
+}
+
+/* Contenu principal : grille 2x2 pour les blocs */
+.contenu {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;  /* Deux colonnes égales */
+    grid-template-rows: 1fr 1fr;     /* Deux lignes égales */
+}
